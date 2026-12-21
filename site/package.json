@@ -4,10 +4,10 @@
   "type": "module",
   "scripts": {
     "build": "bash scripts/build.sh",
-    "dev": "npm run build && wrangler dev --local",
-    "deploy": "npm run build && wrangler deploy"
+    "dev": "npm run build && cf dev",
+    "deploy": "npm run build && cf deploy ./public"
   },
   "devDependencies": {
-    "wrangler": "^4.164.0"
+    "cf": "^1.2.0"
   }
 }
