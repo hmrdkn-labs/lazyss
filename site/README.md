@@ -31,8 +31,8 @@ static-assets site (no Worker script, no bindings). Concept, claims and self-cri
 ```sh
 npm install
 npm run build        # SKIP_GITHUB=1 npm run build keeps the committed public/data/signals.json
-npm run dev          # build, then wrangler dev --local
-npm run deploy       # build, then wrangler deploy (custom domain route is in wrangler.jsonc)
+npm run dev          # build, then cf dev
+npm run deploy       # build, then cf deploy ./public (custom domain route is in cloudflare.config.ts)
 ```
 
 The build needs `gh` (authenticated), `jq` and `node`. A signal that cannot be read is written as `null` and
